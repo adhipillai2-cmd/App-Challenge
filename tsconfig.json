@@ -13,5 +13,5 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-  ]
+, "screens/surprise.js", "screens/map.js", "screens/calculator.js", "App.js"  ]
 }
